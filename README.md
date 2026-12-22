@@ -6,8 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/AbubakerAfzal01/snake-game-project/actions/workflows/python-check.yml">
-    <img src="https://github.com/AbubakerAfzal01/snake-game-project/actions/workflows/python-check.yml/badge.svg" alt="Python syntax check">
-  </a>
+    
   <img src="https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white" alt="Python 3.8+">
   <img src="https://img.shields.io/badge/Pygame-Game%20Development-00BFA5" alt="Pygame">
   <a href="LICENSE">
@@ -19,7 +18,7 @@
 
 ## 🎮 Gameplay Preview
 
- ![Snake Game Gameplay](docs/images/gameplay.png)
+ ![Snake Game Gameplay](resources/gameplay.png)
 
 *In-game screenshot of the Neon Arcade Edition.*
 
