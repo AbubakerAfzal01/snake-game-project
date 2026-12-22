@@ -1,51 +1,85 @@
-# Snake Game - Neon Arcade Edition
+# 🐍 Snake Game — Neon Arcade Edition
 
-[![Python syntax check](https://github.com/AbubakerAfzal01/snake-game-project/actions/workflows/python-check.yml/badge.svg)](https://github.com/AbubakerAfzal01/snake-game-project/actions/workflows/python-check.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<p align="center">
+  A classic Snake game with neon visuals, built with Python and Pygame.
+</p>
 
-A polished grid-based Snake game built with Python and Pygame. Collect
-apples, grow the snake, avoid collisions, and customize the appearance and
-audio from the in-game settings menu.
+<p align="center">
+  <a href="https://github.com/AbubakerAfzal01/snake-game-project/actions/workflows/python-check.yml">
+    <img src="https://github.com/AbubakerAfzal01/snake-game-project/actions/workflows/python-check.yml/badge.svg" alt="Python syntax check">
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white" alt="Python 3.8+">
+  <img src="https://img.shields.io/badge/Pygame-Game%20Development-00BFA5" alt="Pygame">
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License">
+  </a>
+</p>
 
-**Institution:** The Islamia University of Bahawalpur  
-**Developer:** Abu Baker Afzal
+---
 
-## Features
+## 🎮 Gameplay Preview
 
-- Classic Snake gameplay with apple collection and snake growth
-- Wall and self-collision detection
-- Live score and session-best score
-- Five snake color themes: Mint, Cyan, Purple, Pink, and Gold
-- Background music and sound effects with one-click controls
-- Resizable Pygame window with a minimum size of 720 x 520
-- Animated apple, neon styling, and game-over screen
-- Standalone Windows executable
+ ![Snake Game Gameplay](docs/images/gameplay.png)
 
-> Settings and the best score reset when the application closes.
+*In-game screenshot of the Neon Arcade Edition.*
 
-## Download and Play
+---
 
-The repository includes a pre-built Windows executable:
+## ✨ Features
 
-1. Download or clone this repository.
-2. Open `SnakeGame.exe`.
-3. Start playing. Python does not need to be installed.
+- **Classic gameplay** — Collect apples and grow the snake.
+- **Collision detection** — Avoid walls and the snake's own body.
+- **Live scoring** — Track your current score and session best.
+- **Custom themes** — Choose from five snake color themes.
+- **Audio controls** — Toggle background music and sound effects.
+- **Resizable window** — Minimum size of 720 × 520 pixels.
+- **Neon visuals** — Animated apples and a neon-styled game board.
+- **Game-over screen** — Restart the game after a collision.
+- **Standalone executable** — Play on Windows without installing Python.
 
-On Windows Security, SmartScreen, or antivirus software may ask for
-confirmation before running a downloaded executable.
+### 🎨 Snake Color Themes
 
-## Run from Source
+| Theme | Color |
+| --- | --- |
+| Mint | 🟢 |
+| Cyan | 🔵 |
+| Purple | 🟣 |
+| Pink | 🩷 |
+| Gold | 🟡 |
+
+> Settings and the session-best score reset when the application closes.
+
+---
+
+## 📥 Download and Play
+
+1. Open the [GitHub repository](https://github.com/AbubakerAfzal01/snake-game-project).
+2. Select **Code → Download ZIP**.
+3. Extract the downloaded ZIP file.
+4. Open `SnakeGame.exe`.
+
+Python and Pygame are not required to run the standalone Windows executable.
+
+> **Windows users:** SmartScreen or antivirus software may display a warning for an unfamiliar executable. Verify its source before running it.
+
+---
+
+## 🚀 Run from Source
 
 ### Requirements
 
 - Python 3.8 or newer
 - Pygame
+- Git (for cloning the repository)
 
 ### Windows
+
+Run the following commands in PowerShell:
 
 ```powershell
 git clone https://github.com/AbubakerAfzal01/snake-game-project.git
 cd snake-game-project
+
 py -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --upgrade pip
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
@@ -54,17 +88,23 @@ py -m venv .venv
 
 ### macOS and Linux
 
+Run the following commands in your terminal:
+
 ```bash
 git clone https://github.com/AbubakerAfzal01/snake-game-project.git
 cd snake-game-project
+
 python3 -m venv .venv
 source .venv/bin/activate
+
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 python main.py
 ```
 
-## Controls
+---
+
+## ⌨️ Game Controls
 
 | Input | Action |
 | --- | --- |
@@ -73,61 +113,90 @@ python main.py
 | Color buttons | Change the snake theme |
 | Sound button | Toggle music and sound effects |
 | `Esc` or `S` | Close settings |
-| Enter | Start a new run after game over |
-| `Esc` outside settings | Quit |
+| `Enter` | Start a new run after game over |
+| `Esc` outside settings | Quit the game |
 
-After closing settings, gameplay resumes after a short three-second countdown.
+After closing settings, gameplay resumes following a three-second countdown.
 
-## Project Structure
+---
+
+## 📂 Project Structure
 
 ```text
 snake-game-project/
-|-- main.py                 Pygame application source
-|-- requirements.txt        Python dependencies
-|-- resources/              Music and sound effects
-|-- SnakeGame.exe           Pre-built Windows executable
-|-- README.md               Project documentation
-|-- LICENSE                 MIT license
-|-- .gitignore              Generated-file exclusions
-`-- .github/workflows/      GitHub Actions syntax check
+├── main.py
+├── requirements.txt
+├── resources/
+├── SnakeGame.exe
+├── docs/
+│   └── images/
+│       └── gameplay.webp
+├── .github/
+│   └── workflows/
+│       └── python-check.yml
+├── .gitignore
+├── LICENSE
+└── README.md
 ```
 
-## Build a Windows Executable
+| File / Folder | Purpose |
+| --- | --- |
+| `main.py` | Main Pygame application |
+| `requirements.txt` | Python dependencies |
+| `resources/` | Background music and sound effects |
+| `SnakeGame.exe` | Standalone Windows executable |
+| `docs/images/` | Gameplay screenshot |
+| `.github/workflows/` | Automated Python syntax check |
+| `LICENSE` | MIT license |
 
-Create the executable in a Windows virtual environment:
+---
+
+## 📦 Build a Windows Executable
+
+To build your own standalone executable, run these commands in PowerShell from the project directory:
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install pyinstaller
+
 .\.venv\Scripts\python.exe -m PyInstaller --noconfirm --onefile --windowed --name SnakeGame --add-data "resources;resources" --distpath dist main.py
 ```
 
 The generated executable will be available at `dist\SnakeGame.exe`.
 
-## Troubleshooting
+---
+
+## 🛠️ Troubleshooting
 
 ### Pygame is missing
 
-Activate the virtual environment and run:
+Install the project dependencies:
 
-```text
+```bash
 python -m pip install -r requirements.txt
 ```
 
 ### Audio does not play
 
-The game can continue without audio if Pygame cannot initialize the system
-mixer or load a file. Check the system audio device and verify that all files
-inside `resources/` are present.
+- Check your system audio output.
+- Verify that the audio files are present in `resources/`.
+- Check that sound is enabled in the settings menu.
+
+The game can continue without audio if Pygame cannot initialize the system mixer or load an audio file.
 
 ### Resource files cannot be found
 
-Run `main.py` from the repository folder, or keep the `resources/` folder next
-to the source file. For an executable build, include `resources` with PyInstaller
-using the `--add-data` command shown above.
+Run `main.py` from the repository's root directory and ensure that the `resources/` folder is present.
 
-## Attribution and License
+For executable builds, include the resources using the `--add-data` option shown above.
 
-This project is adapted from a Codebasics Pygame Snake tutorial. Original
-tutorial and media source URLs are not recorded in the repository.
+---
+
+
+## 📄 License
 
 This project is distributed under the [MIT License](LICENSE).
+
+---
+
+**Developed by Abu Baker Afzal**  
+The Islamia University of Bahawalpur
