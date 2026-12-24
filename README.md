@@ -5,10 +5,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AbubakerAfzal01/snake-game-project/actions/workflows/python-check.yml">
-    
   <img src="https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white" alt="Python 3.8+">
   <img src="https://img.shields.io/badge/Pygame-Game%20Development-00BFA5" alt="Pygame">
+  <a href="https://github.com/AbubakerAfzal01/snake-game-project/actions/workflows/python-check.yml">
+   
+  </a>
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License">
   </a>
@@ -16,11 +17,15 @@
 
 ---
 
-## 🎮 Gameplay Preview
 
- ![Snake Game Gameplay](resources/gameplay.png)
 
-*In-game screenshot of the Neon Arcade Edition.*
+### 🎬 Demo Video
+
+
+
+https://github.com/user-attachments/assets/d590fc0e-65e9-4143-bc06-f918f28c89e9
+
+
 
 ---
 
@@ -190,6 +195,12 @@ For executable builds, include the resources using the `--add-data` option shown
 
 ---
 
+##  Credits
+
+- Adapted from the Codebasics Pygame Snake tutorial. The neon UI, settings panel, colour themes, wall collision, speed and bug fixes are my own additions.
+- AI coding assistance was used while developing and checking some changes.
+
+---
 
 ## 📄 License
 
